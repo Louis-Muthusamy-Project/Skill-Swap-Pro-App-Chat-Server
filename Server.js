@@ -9,7 +9,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-mongoose.connect("mongodb://localhost:27017/Skill_Swap")
+mongoose.connect("mongodb+srv://Kutty:LouisMuthusamy@skill-swap-pro.pdlbycu.mongodb.net/?appName=Skill-Swap-pro")
 .then(() => console.log("MongoDB connected"))
 .catch(err => console.log(err));
 
